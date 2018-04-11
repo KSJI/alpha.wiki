@@ -19,7 +19,7 @@ Below you will find our prioritized list of software qualities we will be follow
 &ensp; While we want to protect user data, usefulness, correctness, and verifiability are much more important when we build our solution. User data isn't life-threatening, so security isn't one of our top priorities.  
 8. Interoperability  
 &ensp; Interoperability is more important than robustness because various screen sizes (interoperability) are more important than the browser users are using (robustness).  
-9.Robustness  
+9. Robustness  
 &ensp; Robustness is more important than reusability because we don't place much value in our code being reusable. We're guessing that this application will last about as long as the quarter, so reusability and maintainability are less important than robustness.  
 10. Reusability  
 &ensp; Reusability is more important than performance because we don't care much about the computing resources used to run our application.  
