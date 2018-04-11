@@ -14,7 +14,7 @@ Below you will find our prioritized list of software qualities we will be follow
 5. Correctness  
 &ensp; Correctness is less important than verifiability because small aspects of our spec may change over time, but the working features are more important.  We would prefer to stay true to our mission statement rather than following a spec that may be variable.  
 6. User Efficiency  
-&ensp; The time it takes a user to perform a function is less important to us than the program working properly.  
+&ensp; The time it takes a user to perform a function is less important to us than the program working properly.    
 7. Security  
 &ensp; While we want to protect user data, usefulness, correctness, and verifiability are much more important when we build our solution. User data isn't life-threatening, so security isn't one of our top priorities.  
 8. Interoperability  
