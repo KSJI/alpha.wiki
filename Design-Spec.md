@@ -8,20 +8,20 @@ Through a simple search in the iOS App Store we found three apps with average ra
 
 DESIGN  
 Editing Account Settings  
-
+https://drive.google.com/open?id=1EBJZRAwCcn3wV4w0gLRX7hdZN--dG62J  
 Figure 1. Flow chart of editing account settings  
 
 Signing Up an Account  
-
+https://drive.google.com/open?id=1EBJZRAwCcn3wV4w0gLRX7hdZN--dG62J  
 Figure 2. Flow chart of signing up an account  
 Resetting Password  
-
+https://drive.google.com/open?id=1EBJZRAwCcn3wV4w0gLRX7hdZN--dG62J  
 Figure 3. Flow chart of resetting password	  					
 Adding a New Post  
-
+https://drive.google.com/open?id=1EBJZRAwCcn3wV4w0gLRX7hdZN--dG62J
 Figure 4. Flow chart of adding a new post  
 Seeing Analysis on a Post  
-
+https://drive.google.com/open?id=1EBJZRAwCcn3wV4w0gLRX7hdZN--dG62J
 Figure 5. Flow chart of seeing analysis on a post  
 
 
