@@ -17,8 +17,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;We will initially know when a process isn’t working by observing a team member falling behind schedule.  In the case that someone is behind schedule, we will be reactionary and reevaluate individual work loads to spread out responsibilities as needed.  
 
 
-Schedule  
-# Week 1 (5/14)  
+#Schedule  
+## Week 1 (5/14)  
 Ivan 
 - LogIn/SignUp 
 - React Router Setup  
@@ -33,7 +33,7 @@ Ju An
 - Image uploading  
   
 
-# Week 2 (5/21)  
+## Week 2 (5/21)  
 Ivan
 - AcceptTerms
 
@@ -47,7 +47,7 @@ Ju An
 - DeleteImage  
   
 
-# Week 3 (5/28)  
+## Week 3 (5/28)  
 Ivan 
 - Forgot Password
 - Test
@@ -62,7 +62,7 @@ Ju An
 - Color Processing  
   
 
-# Week 4 (5/4)  
+## Week 4 (5/4)  
 Ivan 
 - Test & Evaluate HW
 
