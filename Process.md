@@ -14,7 +14,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;The primary way we will know we’re making progress is by beginning to connect the completed pieces.  We plan to incrementally integrate working pieces onto a development branch on GitHub (see the schedule below for dates we plan to have pieces completed by) and test the completed pieces as we go.  
 
 **What practices will you follow to improve your process if it's not working?**  
-&nbsp;&nbsp;&nbsp;&nbsp;We will initially know when a process isn’t working by observing a team member falling behind schedule.  In the case that someone is behind schedule, we will be reactionary and reevaluate individual work loads to spread out responsibilities as needed.  
+&nbsp;&nbsp;&nbsp;&nbsp;We will initially know when a process isn’t working by observing a team member falling behind schedule.  In the case that someone is behind schedule, we will be reactionary and reevaluate individual workloads to spread out responsibilities as needed.  In the case that a team member drops the class, ceases communication, or Google Vision stops working, we will similarly reevaluate individual workload, and potentially rely on other forms of image evaluation if Google isn't an option.  
 
 
 # Schedule  
