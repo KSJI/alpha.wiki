@@ -64,13 +64,13 @@ Ju An
 
 # Week 4 (5/4)  
 Ivan 
-- Test
+- Test & Evaluate HW
 
 Kyle
-- Test
+- Test & Patch HW
 
 Soobin
-- Test
+- Test & Presentation HW
 
 Ju An
-- Test
+- Test & Release HW
