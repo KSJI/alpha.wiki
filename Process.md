@@ -17,7 +17,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;We will initially know when a process isn’t working by observing a team member falling behind schedule.  In the case that someone is behind schedule, we will be reactionary and reevaluate individual work loads to spread out responsibilities as needed.  
 
 
-#Schedule  
+# Schedule  
 ## Week 1 (5/14)  
 Ivan 
 - LogIn/SignUp 
