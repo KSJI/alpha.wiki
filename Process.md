@@ -68,13 +68,17 @@ Ju An
 - 6/7: Homework 11 - Final Presentation from 4:30-6:20
 
 Ivan 
-- Test & Evaluate HW
+- Test & Evaluate HW 
+- Reflection HW
 
 Kyle
-- Test, Evaluate HW & Patch HW 
+- Test & Patch HW 
+- Reflection HW
 
 Soobin
-- Test, Evaluate HW & Presentation HW
+- Test & Presentation HW
+- Reflection HW
 
 Ju An
-- Test, Evaluate HW & Release HW
+- Test & Release HW
+- Reflection HW
