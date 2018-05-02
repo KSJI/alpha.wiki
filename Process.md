@@ -48,6 +48,8 @@ Ju An
   
 
 ## Week 3 (5/28)  
+- 5/17 After Lecture: Freeze Requirements Meeting
+
 Ivan 
 - Forgot Password
 - Test
@@ -62,15 +64,17 @@ Ju An
 - Color Processing  
   
 
-## Week 4 (5/4)  
+## Week 4 (6/4)  
+- 6/7: Homework 11 - Final Presentation from 4:30-6:20
+
 Ivan 
 - Test & Evaluate HW
 
 Kyle
-- Test & Patch HW
+- Test, Evaluate HW & Patch HW 
 
 Soobin
-- Test & Presentation HW
+- Test, Evaluate HW & Presentation HW
 
 Ju An
-- Test & Release HW
+- Test, Evaluate HW & Release HW
